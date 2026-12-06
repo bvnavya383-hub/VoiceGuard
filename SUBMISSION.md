@@ -2,8 +2,8 @@
 
 **Candidate Name:** Balligalla Venkataramana Navyasri Sai  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE7954  
-**GitHub Repository Link:** [ADD YOUR VOICEGUARD REPOSITORY URL]  
-**Target Commit Hash:** [ADD FINAL COMMIT HASH]
+**GitHub Repository Link:** https://github.com/bvnavya383-hub/VoiceGuard 
+**Target Commit Hash:** aea7c91e16b09cf527cfc062144ccb5741958de2
 
 ## 1. Problem Definition
 
