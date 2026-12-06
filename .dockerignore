@@ -1,4 +1,7 @@
 
 __pycache__/
 *.pyc
-.git
+.git/
+venv/
+.env
+out/
