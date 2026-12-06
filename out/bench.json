@@ -1,0 +1,20 @@
+{
+  "calls": 100000,
+  "workers": 1,
+  "wall_seconds": 54.34,
+  "throughput_calls_per_sec": 1840.4,
+  "audit_latency_us": {
+    "p50": 420.7,
+    "p95": 807.3,
+    "p99": 1338.3,
+    "max": 123928.1
+  },
+  "flagged_fraction": 0.1355,
+  "headroom_vs_100k_per_day_avg": 1590.1,
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.22621-SP0",
+    "cpu_count": 16,
+    "note": "latency = audit only (Tier 1 + Tier 2); throughput is end-to-end incl. call simulation, so a lower bound"
+  }
+}

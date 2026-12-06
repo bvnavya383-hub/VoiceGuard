@@ -1,0 +1,3 @@
+
+# No third-party dependencies: Python standard library only.
+# Reproducibility comes from the pinned base image in the Dockerfile.
